@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T14:10:30Z",
+  "updated_at": "2026-11-28T15:54:01Z",
   "count": 12,
   "campaigns": [
     {
@@ -27,7 +27,9 @@
         "entertainment"
       ],
       "requirements_summary": "Must tag @kaicenat in caption; 15-60s vertical; no reposting unedited VOD segments; English captions required.",
-      "scraped_at": "2026-11-25T14:10:30Z"
+      "scraped_at": "2026-11-25T14:10:30Z",
+      "availability_status": "closed",
+      "availability_checked_at": "2026-11-28T15:54:01Z"
     },
     {
       "id": "whop:cr_cursor_ai_launch",
@@ -56,7 +58,9 @@
         "saas"
       ],
       "requirements_summary": "Show real Cursor UI in first 3s; include #cursorai; no botted views or engagement pods.",
-      "scraped_at": "2026-11-25T14:10:30Z"
+      "scraped_at": "2026-11-25T14:10:30Z",
+      "availability_status": "closed",
+      "availability_checked_at": "2026-11-28T15:54:00Z"
     },
     {
       "id": "whop:cr_lex_podcast_clips",
@@ -83,7 +87,9 @@
         "business"
       ],
       "requirements_summary": "Use official episode Drive folder; no third-party watermarks; episode number required in description.",
-      "scraped_at": "2026-11-25T14:10:30Z"
+      "scraped_at": "2026-11-25T14:10:30Z",
+      "availability_status": "closed",
+      "availability_checked_at": "2026-11-28T15:54:00Z"
     },
     {
       "id": "whop:cr_gta6_hype_streamers",
@@ -110,7 +116,9 @@
         "gta"
       ],
       "requirements_summary": "Split-screen facecam + gameplay required; no copyrighted background music; min 10,000 views per clip to qualify.",
-      "scraped_at": "2026-11-25T14:10:30Z"
+      "scraped_at": "2026-11-25T14:10:30Z",
+      "availability_status": "closed",
+      "availability_checked_at": "2026-11-28T15:54:00Z"
     },
     {
       "id": "whop:cr_StakeClone_high_rpm",
@@ -137,7 +145,9 @@
         "slots"
       ],
       "requirements_summary": "Must overlay promo banner top-center (high account ban risk on TikTok/Shorts); 18+ disclaimer required.",
-      "scraped_at": "2026-11-25T14:10:30Z"
+      "scraped_at": "2026-11-25T14:10:30Z",
+      "availability_status": "closed",
+      "availability_checked_at": "2026-11-28T15:54:00Z"
     },
     {
       "id": "whop:cr_fitness_app_ugc",
@@ -163,7 +173,9 @@
         "apps"
       ],
       "requirements_summary": "Original face-on camera UGC only (no reposted clips); film scanning meal in app; #ad disclosure required.",
-      "scraped_at": "2026-11-25T14:10:30Z"
+      "scraped_at": "2026-11-25T14:10:30Z",
+      "availability_status": "closed",
+      "availability_checked_at": "2026-11-28T15:54:01Z"
     },
     {
       "id": "whop:cr_almost_depleted_pool",
@@ -189,7 +201,9 @@
         "interviews"
       ],
       "requirements_summary": "Pool 98% depleted; submissions close automatically once remaining budget hits $0.",
-      "scraped_at": "2026-11-25T14:10:30Z"
+      "scraped_at": "2026-11-25T14:10:30Z",
+      "availability_status": "closed",
+      "availability_checked_at": "2026-11-28T15:54:00Z"
     },
     {
       "id": "whop:cr_indie_music_push",
@@ -216,7 +230,9 @@
         "edits"
       ],
       "requirements_summary": "Must attach official platform sound at >=15% volume; anime, car, or gaming montages allowed.",
-      "scraped_at": "2026-11-25T14:10:30Z"
+      "scraped_at": "2026-11-25T14:10:30Z",
+      "availability_status": "closed",
+      "availability_checked_at": "2026-11-28T15:54:01Z"
     },
     {
       "id": "whop:cr_ecom_gadget_clips",
@@ -243,7 +259,9 @@
         "setup"
       ],
       "requirements_summary": "Use official B-roll pack or own footage; link in bio not required; no competitor keyboards visible.",
-      "scraped_at": "2026-11-25T14:10:30Z"
+      "scraped_at": "2026-11-25T14:10:30Z",
+      "availability_status": "closed",
+      "availability_checked_at": "2026-11-28T15:54:01Z"
     },
     {
       "id": "whop:cr_sports_highlights",
@@ -271,7 +289,9 @@
         "entertainment"
       ],
       "requirements_summary": "Press conference & interview footage only (no PPV broadcast fight footage to avoid DMCA strikes).",
-      "scraped_at": "2026-11-25T14:10:30Z"
+      "scraped_at": "2026-11-25T14:10:30Z",
+      "availability_status": "closed",
+      "availability_checked_at": "2026-11-28T15:54:01Z"
     },
     {
       "id": "whop:cr_finance_podcast",
@@ -298,7 +318,9 @@
         "business"
       ],
       "requirements_summary": "No fake profit screenshots or guaranteed return claims; keep speaker attribution visible.",
-      "scraped_at": "2026-11-25T14:10:30Z"
+      "scraped_at": "2026-11-25T14:10:30Z",
+      "availability_status": "closed",
+      "availability_checked_at": "2026-11-28T15:54:01Z"
     },
     {
       "id": "whop:cr_comedy_skit_reclips",
@@ -325,7 +347,9 @@
         "entertainment"
       ],
       "requirements_summary": "Dynamic word-by-word captions required; tag comedian handle in title or description.",
-      "scraped_at": "2026-11-25T14:10:30Z"
+      "scraped_at": "2026-11-25T14:10:30Z",
+      "availability_status": "closed",
+      "availability_checked_at": "2026-11-28T15:54:01Z"
     }
   ]
 }
