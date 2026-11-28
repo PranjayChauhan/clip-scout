@@ -20,6 +20,7 @@ from src.mcp_app import (  # noqa: E402
     mcp,
     refresh_campaigns,
     save_profile,
+    verify_campaign_availability,
 )
 
 __all__ = [
@@ -30,6 +31,7 @@ __all__ = [
     "save_profile",
     "refresh_campaigns",
     "get_top_campaigns",
+    "verify_campaign_availability",
 ]
 
 if __name__ == "__main__":

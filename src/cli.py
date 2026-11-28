@@ -11,6 +11,7 @@ from rich.console import Console
 from rich.table import Table
 
 from src.adapters import scrape_active_campaigns
+from src.availability import verify_campaigns
 from src.discovery import (
     DEFAULT_PLATFORMS_PATH,
     ensure_fresh_trusted_registry,
@@ -305,6 +306,11 @@ def cmd_scrape(
         "--fixture",
         help="Optional fixture JSON path for deterministic offline/CI testing.",
     ),
+    verify: bool = typer.Option(
+        False,
+        "--verify",
+        help="Live-check each scraped campaign URL for availability (network).",
+    ),
 ) -> None:
     """Stage 2: Ensure Stage 0 registry is fresh, then run active trusted adapters -> data/campaigns.json."""
     if fixture is None:
@@ -316,6 +322,9 @@ def cmd_scrape(
         platforms_path=platforms_path,
         fixture_path=fixture,
     )
+
+    if verify:
+        campaigns = verify_campaigns(campaigns)
 
     if campaigns or not output_path.exists():
         save_campaigns(campaigns, output_path)
@@ -361,6 +370,11 @@ def cmd_top(
         "-f",
         help="Output format: 'json' (compact ~500 tokens for AI agents) or 'markdown'.",
     ),
+    verify_availability: bool = typer.Option(
+        False,
+        "--verify-availability",
+        help="Live-check each campaign URL for availability before ranking (network).",
+    ),
 ) -> None:
     """Stage 3: Filter out inactive platforms, rank by Real Value Score (0-100), and output Top N."""
     profile = load_profile_or_default(profile_path)
@@ -368,6 +382,10 @@ def cmd_top(
     campaigns = load_campaigns(campaigns_path)
     if active_trusted_ids:
         campaigns = [c for c in campaigns if c.platform in active_trusted_ids]
+
+    if verify_availability:
+        campaigns = verify_campaigns(campaigns)
+        save_campaigns(campaigns, campaigns_path)
 
     ranked = rank_campaigns(campaigns, profile=profile, limit=limit)
 
@@ -378,6 +396,52 @@ def cmd_top(
         typer.echo(render_markdown_top(ranked), nl=False)
     else:
         raise typer.BadParameter("Expected --format to be 'json' or 'markdown'.")
+
+
+@app.command("verify")
+def cmd_verify(
+    campaigns_path: Path = typer.Option(
+        DEFAULT_CAMPAIGNS_PATH,
+        "--campaigns-path",
+        "-c",
+        help="Path to data/campaigns.json to verify.",
+    ),
+    timeout: float = typer.Option(
+        10.0,
+        "--timeout",
+        help="Per-campaign HTTP timeout in seconds.",
+    ),
+    output_format: str = typer.Option(
+        "table",
+        "--format",
+        help="Output format: 'table' or 'json'.",
+    ),
+) -> None:
+    """Verify live availability of cached campaigns and update their status."""
+    campaigns = load_campaigns(campaigns_path)
+    if not campaigns:
+        typer.echo("No campaigns to verify.")
+        return
+
+    verified = verify_campaigns(campaigns, timeout_seconds=timeout)
+    save_campaigns(verified, campaigns_path)
+
+    counts: dict[str, int] = {}
+    for c in verified:
+        key = c.availability_status or "unknown"
+        counts[key] = counts.get(key, 0) + 1
+
+    if output_format.lower() == "json":
+        typer.echo(json.dumps({"counts": counts, "campaigns": [c.model_dump(mode="json") for c in verified]}, indent=2))
+        return
+
+    table = Table(title="Campaign Availability Verification")
+    table.add_column("Status", style="bold")
+    table.add_column("Count", justify="right")
+    for status, count in sorted(counts.items()):
+        table.add_row(status, str(count))
+    stdout_console.print(table)
+    stdout_console.print(f"Updated {len(verified)} campaigns -> {campaigns_path}")
 
 
 if __name__ == "__main__":

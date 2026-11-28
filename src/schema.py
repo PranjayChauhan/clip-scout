@@ -94,6 +94,14 @@ class Campaign(BaseModel):
         description="Concise brief rules, required tags/watermarks, and rejection traps",
     )
     scraped_at: str = Field(default_factory=utc_now_iso, description="ISO-8601 UTC scrape timestamp")
+    availability_status: Optional[Literal["available", "closed", "unknown"]] = Field(
+        default=None,
+        description="Live availability check result for the campaign URL (None = not yet verified).",
+    )
+    availability_checked_at: Optional[str] = Field(
+        default=None,
+        description="ISO-8601 UTC timestamp of the last availability check.",
+    )
 
     @field_validator("allowed_socials", mode="before")
     @classmethod

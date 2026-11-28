@@ -9,6 +9,7 @@ from typing import Optional
 from fastmcp import FastMCP
 
 from src.adapters import scrape_active_campaigns
+from src.availability import verify_campaigns
 from src.cli import DEFAULT_PROFILE_PATH, load_profile_or_default
 from src.discovery import (
     DEFAULT_PLATFORMS_PATH,
@@ -132,6 +133,7 @@ def refresh_campaigns(
     platforms_path: str = str(DEFAULT_PLATFORMS_PATH),
     campaigns_path: str = str(DEFAULT_CAMPAIGNS_PATH),
     force: bool = False,
+    verify_availability: bool = False,
 ) -> dict:
     """Refresh data/campaigns.json using only live-verified active trusted adapters."""
     plat_file = Path(platforms_path)
@@ -153,6 +155,8 @@ def refresh_campaigns(
         profile=profile,
         platforms_path=plat_file,
     )
+    if verify_availability:
+        campaigns = verify_campaigns(campaigns)
     if campaigns or not camp_file.exists():
         save_campaigns(campaigns, camp_file)
         final_count = len(campaigns)
@@ -178,6 +182,7 @@ def get_top_campaigns(
     platforms_path: str = str(DEFAULT_PLATFORMS_PATH),
     campaigns_path: str = str(DEFAULT_CAMPAIGNS_PATH),
     limit: int = 10,
+    verify_availability: bool = False,
 ) -> dict:
     """Return compact ranked Top N campaigns (~500 tokens max) strictly from active trusted platforms."""
     profile = load_profile_or_default(Path(profile_path))
@@ -185,6 +190,10 @@ def get_top_campaigns(
     campaigns = load_campaigns(Path(campaigns_path))
     if active_trusted_ids:
         campaigns = [c for c in campaigns if c.platform in active_trusted_ids]
+
+    if verify_availability:
+        campaigns = verify_campaigns(campaigns)
+        save_campaigns(campaigns, Path(campaigns_path))
 
     ranked = rank_campaigns(campaigns, profile=profile, limit=min(max(limit, 1), 25))
     return {
@@ -217,6 +226,24 @@ def get_top_campaigns(
             for item in ranked
         ],
     }
+
+
+@mcp.tool()
+def verify_campaign_availability(
+    campaigns_path: str = str(DEFAULT_CAMPAIGNS_PATH),
+    timeout_seconds: float = 10.0,
+) -> dict:
+    """Live-check each cached campaign URL for availability and update data/campaigns.json."""
+    campaigns = load_campaigns(Path(campaigns_path))
+    if not campaigns:
+        return {"verified": 0, "counts": {}}
+    verified = verify_campaigns(campaigns, timeout_seconds=timeout_seconds)
+    save_campaigns(verified, Path(campaigns_path))
+    counts: dict[str, int] = {}
+    for c in verified:
+        key = c.availability_status or "unknown"
+        counts[key] = counts.get(key, 0) + 1
+    return {"verified": len(verified), "counts": counts}
 
 
 def main() -> None:

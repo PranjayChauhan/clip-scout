@@ -110,6 +110,10 @@ def filter_campaigns(
 
     passed: list[Campaign] = []
     for c in campaigns:
+        # Exclude campaigns verified as closed/unavailable.
+        if getattr(c, "availability_status", None) == "closed":
+            continue
+
         if allowed_platforms and c.platform.lower() not in allowed_platforms:
             continue
 
