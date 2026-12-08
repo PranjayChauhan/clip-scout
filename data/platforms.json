@@ -21,8 +21,8 @@
       "x"
     ],
     "adapter_implemented": true,
-    "trust_notes": "Decentralized clipping & UGC bounty marketplace on Whop (10% platform fee; free for clippers). [Verified live clipping activity (signals: clip, content rewards, payout, bounties)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "trust_notes": "Decentralized clipping & UGC bounty marketplace on Whop (10% platform fee; free for clippers). [Verified live clipping activity (signals: clip, content rewards, cpm, payout)]",
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "content_rewards",
@@ -45,7 +45,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Dedicated Content Rewards clipping & UGC campaign portal. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "vyro",
@@ -66,7 +66,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Creator-backed short-form distribution & CPM clipping marketplace. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "clipping_net",
@@ -88,7 +88,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Standalone clipping network for streamers, music labels, and consumer brands. [Live host behind WAF/rate-limit (HTTP 429)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "clipster",
@@ -110,7 +110,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Performance-based creator marketing & clipping campaign platform. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "promote_fun",
@@ -132,7 +132,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Performance-based creator campaign & promotional distribution marketplace. [Verified live clipping activity (signals: post content, get paid, creator campaigns, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "clipping_io",
@@ -154,7 +154,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Managed creator & brand clipping network with CPM payouts. [Verified live clipping activity (signals: clip, clipping, /1k, cpm)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "ssemble",
@@ -175,7 +175,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Native Clip Rewards marketplace integrated into Ssemble. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "picsart_clipping",
@@ -196,7 +196,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Official Picsart creator clipping reward program. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "clipaffiliates",
@@ -214,7 +214,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Known shut-down platform retained as inactive regression sentinel. [Offline / unreachable (ConnectTimeout)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "clippingculture_com",
@@ -232,7 +232,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Independently discovered via live web search; audited by Stage 0 activity gate. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "findclout_com",
@@ -250,7 +250,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Independently discovered via live web search; audited by Stage 0 activity gate. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "clippingalpha_com",
@@ -268,7 +268,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Independently discovered via live web search; audited by Stage 0 activity gate. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "clipclap_io",
@@ -286,7 +286,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Independently discovered via live web search; audited by Stage 0 activity gate. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "clippingprograms_com",
@@ -304,7 +304,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Independently discovered via live web search; audited by Stage 0 activity gate. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "clippingdaily_com",
@@ -322,7 +322,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Independently discovered via live web search; audited by Stage 0 activity gate. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "streamclipping_ai",
@@ -340,7 +340,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Independently discovered via live web search; audited by Stage 0 activity gate. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "luminaclippers_com",
@@ -358,7 +358,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Independently discovered via live web search; audited by Stage 0 activity gate. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "help_contentrewards_com",
@@ -376,7 +376,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Independently discovered via live web search; audited by Stage 0 activity gate. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "vues_app",
@@ -394,7 +394,7 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Independently discovered via live web search; audited by Stage 0 activity gate. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
   },
   {
     "id": "fastclips_app",
@@ -412,6 +412,24 @@
     ],
     "adapter_implemented": false,
     "trust_notes": "Independently discovered via live web search; audited by Stage 0 activity gate. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
-    "last_verified": "2026-12-07T17:38:22Z"
+    "last_verified": "2026-12-08T01:29:53Z"
+  },
+  {
+    "id": "earnbase_io",
+    "name": "Earnbase - Post clips for brands, get paid per 1,000 views",
+    "url": "https://earnbase.io/",
+    "model": "open_marketplace",
+    "status": "active",
+    "free_to_join": true,
+    "typical_rpm_range": "Varies (live discovered)",
+    "payout_methods": [],
+    "supported_socials": [
+      "tiktok",
+      "reels",
+      "shorts"
+    ],
+    "adapter_implemented": false,
+    "trust_notes": "Independently discovered via live web search; audited by Stage 0 activity gate. [Verified live clipping activity (signals: clip, clipping, campaign, campaigns)]",
+    "last_verified": "2026-12-08T01:29:53Z"
   }
 ]
